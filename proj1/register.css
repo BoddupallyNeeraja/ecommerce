@@ -1,0 +1,96 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Register form card */
+form {
+    background: #ffffff;
+    width: 380px;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* Form heading (optional future use) */
+form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Labels */
+form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Input fields */
+form input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #43cea2;
+    box-shadow: 0 0 0 2px rgba(67, 206, 162, 0.25);
+}
+
+/* Message text */
+#msg {
+    margin-top: 12px;
+    font-size: 14px;
+    text-align: center;
+    min-height: 18px;
+}
+
+/* Register button */
+#btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 11px;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(24, 90, 157, 0.3);
+}
+
+#btn:active {
+    transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+    form {
+        width: 90%;
+        padding: 26px;
+    }
+}
